@@ -9,6 +9,11 @@ research_status: Initial landscape investigation
 # A Materialist Theory of Anarchism
 Working notes toward a materialist account of decentralized freedom, technological abundance, and human flourishing
 
+**Research overview:** An exploratory study of how productive technologies, economic institutions and access to material resources relate to practical freedom. It compares theoretical traditions and examines unresolved questions rather than presenting a settled conclusion.
+
+**Start here:** Read the purpose and central question below, then follow the research sections and cited sources. The editorial note explains the human-directed, AI-assisted research process and its limitations.
+
+
 >AI-assisted research and editorial note
 >
 >This repository is a human-directed research collection developed and iteratively curated with AI assistance. AI tools have been used to discover research leads, summarize and compare material, organize themes, and draft and revise sections. The documents should not be mistaken for independently verified academic scholarship or assumed to be wholly human-authored prose.
