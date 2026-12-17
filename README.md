@@ -1524,4 +1524,49 @@ For future case studies, use the same evidence ladder:
 5. Autonomy: whether users can inspect, modify, repair, self-host, and leave the system.
 6. Consequences: who benefits, who bears risks, and what new dependencies or power concentrations appear.
 
+29. Software freedom, copyleft, and licensing the digital commons
+
+Software licensing provides a concrete case of how legal institutions can expand or restrict practical freedom. Digital works can often be reproduced at low marginal cost, yet development, maintenance, infrastructure and creators' livelihoods still require resources. Licenses are one way of negotiating this tension within existing property law.
+
+### GNU and the free software movement
+
+The GNU Project and Free Software Foundation distinguish freedom from price. Their four essential freedoms concern running software for any purpose, studying and modifying it, redistributing copies, and distributing modified versions. Access to source code is necessary for meaningful exercise of the modification freedoms.
+
+Copyleft is particularly relevant: rather than abandoning copyright, it uses copyright permissions and conditions to preserve downstream freedoms. The GNU GPL permits commercial use and sale, but requires covered redistributed derivatives to retain the applicable freedoms. The GNU AGPL additionally addresses certain network-service uses of modified software. Neither prohibits corporate participation simply because it is corporate.
+
+Primary references:
+
+- [GNU — The Free Software Definition](https://www.gnu.org/philosophy/free-sw.html)
+- [GNU — What is Copyleft?](https://www.gnu.org/licenses/copyleft.html)
+- [GNU General Public License v3](https://www.gnu.org/licenses/gpl-3.0.html)
+- [GNU Affero General Public License v3](https://www.gnu.org/licenses/agpl-3.0.html)
+- [GNU Manifesto](https://www.gnu.org/gnu/manifesto.html)
+
+### Comparative licensing models
+
+- [MIT](https://opensource.org/license/mit) and [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0): permissive licensing, allowing broad reuse including proprietary commercial derivatives.
+- [Creative Commons](https://creativecommons.org/share-your-work/cclicenses/): licensing cultural and educational works, including attribution, share-alike and noncommercial models. These are generally not recommended for software.
+- [Commons Clause](https://commonsclause.com/): a source-available restriction on selling products or services whose value derives substantially from covered software; its scope can include hosting and support.
+- [PolyForm](https://polyformproject.org/): source-available licenses with different commercial and competitive restrictions.
+- [Functional Source License](https://fsl.software/) and [Fair Source](https://fair.io/): approaches to balancing commercial protection with eventual open-source release.
+- [Open Source Definition](https://opensource.org/osd): a useful boundary for comparison; restrictions on commercial activity or classes of users are not compatible with this definition.
+
+### Freedom, appropriation, and material security
+
+The project's originating problem appears directly in licensing choices: creators may welcome free access, modification, community forks, sponsorship and professional opportunities while fearing commercial appropriation that threatens their own livelihood. Copyleft and source-available restrictions address different concerns. Copyleft protects downstream freedoms without prohibiting commercial sale; restrictions on sale may protect a creator's economic position while reducing some downstream freedoms. Neither automatically prevents concentrated power or guarantees material security.
+
+SoundThing is a related practical experiment in separating freedom to create and monetize music from permission to sell the software itself. See [its license](https://github.com/KRMRGold/SoundThing/blob/main/LICENSE). This is an illustration of the tension, not evidence that the chosen legal mechanism resolves it.
+
+Piracy, preservation, access barriers, and AI training on existing creative work raise related questions about consent, attribution, exclusion and the distribution of economic benefits. Unauthorized copying, licensed reuse and AI training should not be treated as legally or ethically identical; investigate their specific circumstances and competing arguments.
+
+Questions for further research:
+
+- When does copyright protect individual autonomy, and when does it become a mechanism of exclusion?
+- Can reciprocal licensing preserve a commons while supporting sustainable maintenance and livelihoods?
+- What are the actual effects of corporate participation in free software, including funding, governance influence and appropriation?
+- How might public provisioning, cooperative ownership, donations and sponsorship reduce creators' dependence on exclusive rights?
+- Under what material conditions could creators freely choose openness without risking their ability to live?
+
+These are research leads, not legal advice or a recommendation that all projects adopt one license.
+
 End of working draft — research and theoretical development remain open.
