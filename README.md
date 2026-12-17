@@ -1551,6 +1551,21 @@ Primary references:
 - [Functional Source License](https://fsl.software/) and [Fair Source](https://fair.io/): approaches to balancing commercial protection with eventual open-source release.
 - [Open Source Definition](https://opensource.org/osd): a useful boundary for comparison; restrictions on commercial activity or classes of users are not compatible with this definition.
 
+### Blender: commercial activity within a free software commons
+
+[Blender](https://www.blender.org/about/license/) is a practical example of GNU software freedom supporting professional and commercial activity. Its overall software distribution is licensed under GPL version 3 or later; individual components can have different compatible licenses. Artists and studios can use Blender commercially and retain rights over their original creative output, subject to any separate third-party rights. People may also sell copies or modified versions of Blender, provided they comply with the applicable GPL conditions. Recipients retain the freedom to redistribute covered software.
+
+This illustrates a distinction emphasized by GNU: free software is not necessarily noncommercial software. Commercial activity can support a shared productive resource without requiring exclusive control over that resource. Copyleft protects downstream software freedoms rather than prohibiting people from earning money.
+
+Blender also offers an institutional case to investigate: nonprofit stewardship, community development, professional production, donations and corporate funding coexist around a shared software infrastructure. Its existence does not establish that every contributor is economically secure or that corporate influence is absent. Study how funding, governance and maintenance actually operate, and whether comparable arrangements could support other creative tools.
+
+Primary references:
+
+- [Blender — License](https://www.blender.org/about/license/)
+- [Blender Development Fund](https://fund.blender.org/)
+- [GNU — Selling Free Software](https://www.gnu.org/philosophy/selling.html)
+- [GNU — The Free Software Definition](https://www.gnu.org/philosophy/free-sw.html)
+
 ### Freedom, appropriation, and material security
 
 The project's originating problem appears directly in licensing choices: creators may welcome free access, modification, community forks, sponsorship and professional opportunities while fearing commercial appropriation that threatens their own livelihood. Copyleft and source-available restrictions address different concerns. Copyleft protects downstream freedoms without prohibiting commercial sale; restrictions on sale may protect a creator's economic position while reducing some downstream freedoms. Neither automatically prevents concentrated power or guarantees material security.
