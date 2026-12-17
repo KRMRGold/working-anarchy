@@ -22,6 +22,8 @@ Working notes toward a materialist account of decentralized freedom, technologic
 >
 >The purpose is to make collected research easier for other people to explore, question, extend, or summarize with their own AI tools if they wish. It is a starting point for independent inquiry, not a prescribed conclusion or a request to adopt one ideology. Readers are encouraged to follow the questions and directions they find useful.
 
+The [CC BY 4.0 license](LICENSE) applies only to original contributions to the extent they are copyrightable and the relevant rights are held by the project author. Referenced third-party works retain their respective rights and licenses.
+
 1. Purpose  
 This document investigates the possibility of developing a contemporary materialist theory of anarchism.
 
